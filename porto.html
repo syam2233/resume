@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Syam Babu – Portfolio</title>
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #eef2f7, #dfe9f3);
+      color: #2c3e50;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1abc9c, #2c3e50);
+      color: white;
+      text-align: center;
+      padding: 40px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      animation: fadeDown 1s ease;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 8px;
+      animation: fadeUp 1.2s ease;
+    }
+
+    .contact a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 30px;
+      padding: 30px;
+    }
+
+    h2 {
+      border-left: 5px solid #1abc9c;
+      padding-left: 10px;
+    }
+
+    .card {
+      margin-bottom: 20px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .tags span {
+      display: inline-block;
+      background: #ecf0f1;
+      padding: 6px 12px;
+      margin: 5px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      transition: 0.3s;
+    }
+
+    .tags span:hover {
+      background: #1abc9c;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2c3e50;
+      color: white;
+    }
+
+    /* Keyframe Animations */
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AKUNURU SYAM BABU</h1>
+      <p>Aspiring Software Developer | CSE Student</p>
+      <div class="contact">
+        <a href="mailto:akunurusyambabu2233@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/akunuru-syam-babu-2389352a0" target="_blank">LinkedIn</a>
+      </div>
+    </header>
+
+    <div class="content">
+      <div>
+        <div class="card" data-aos="fade-up">
+          <h2>About Me</h2>
+          <p>
+            Motivated Computer Science student with a passion for web development, problem-solving, and building real-world applications. Actively participates in hackathons and enjoys learning new technologies.
+          </p>
+        </div>
+
+        <div class="card" data-aos="fade-right">
+          <h2>Education</h2>
+          <p>
+            <strong>B.Tech in Computer Science and Engineering</strong><br>
+            Dhanekula Institute of Engineering and Technology<br>
+            CGPA: 8.5 | Expected Graduation: 2027
+          </p>
+        </div>
+
+        <div class="card" data-aos="zoom-in">
+          <h2>Projects</h2>
+          <ul>
+            <li><strong>Driver Distraction Alert:</strong> Vision-based system to detect distracted driving.</li>
+            <li><strong>Unity 3D Game:</strong> Developed interactive gameplay using Unity engine.</li>
+          </ul>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+          <h2>Experience</h2>
+          <ul>
+            <li>Participated in 4–5 hackathons, collaborating in teams to solve real-world problems.</li>
+          </ul>
+        </div>
+
+        <div class="card" data-aos="fade-up">
+          <h2>Achievements</h2>
+          <ul>
+            <li><strong>WorldSkills State Level Selection:</strong> Selected in 3D Digital Game Art, won ₹20,000 prize money, and advanced to national level.</li>
+            <li>Maintained strong academic performance with CGPA of 8.5.</li>
+            <li>Completed certifications from Infosys, Google Cloud, IIT Bombay, and Oracle.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <div class="card" data-aos="fade-left">
+          <h2>Technical Skills</h2>
+          <div class="tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Frontend Development</span>
+          </div>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <h2>Soft Skills</h2>
+          <div class="tags">
+            <span>Communication</span><span>Teamwork</span><span>Leadership</span><span>Problem Solving</span>
+          </div>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <h2>Certifications</h2>
+          <ul>
+            <li>Infosys Springboard</li>
+            <li>Google Cloud</li>
+            <li>IIT Bombay</li>
+            <li>Oracle</li>
+          </ul>
+        </div>
+
+        <div class="card" data-aos="fade-left">
+          <h2>Hobbies</h2>
+          <ul>
+            <li>Reading Books</li>
+            <li>Listening to Music</li>
+            <li>Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 Syam Babu</p>
+    </footer>
+  </div>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+</body>
+</html>
